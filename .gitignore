@@ -1,0 +1,2 @@
+# Local environment (copy from .env.example). Never commit real secrets.
+.env
